@@ -1,0 +1,4 @@
+{
+  "name": "Sentiment Scout",
+  "description": "Aggregates and summarizes feedback from Reddit, Google Reviews, and other forums using Gemini's Search Grounding to provide comprehensive sentiment analysis on any topic."
+}
